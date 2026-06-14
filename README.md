@@ -1,11 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=200&section=header&text=Radha%20Teli&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Finance%20%C3%97%20Analytics%20%C3%97%20Strategy&descAlignY=55&descSize=22" width="100%"/>
+# ⟨ R A D H A   T E L I ⟩
 
-<!-- Typing Animation -->
-<a href="https://github.com/radhateli">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=700&lines=M.Sc.+Economics+%26+Management;Business+Analytics+Enthusiast;Finance+%2B+Data+%3D+Better+Decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;Turning+Numbers+Into+Business+Impact" alt="Typing SVG" />
-</a>
+### Finance × Analytics × Marketing × Strategy
+
+### Turning Numbers Into Business Decisions
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&width=700&lines=Business+Analytics;Finance+%26+Strategy;Mathematics+Driven+Thinking;SQL+%7C+Python+%7C+PowerBI"/>
+
+</div>
 
 <br/>
 
@@ -19,24 +22,18 @@
 
 ## 👩‍💼 About Me
 
-<img align="right" alt="Analytics GIF" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+math
+Business\ Growth =
+Data + Strategy + Financial\ Decisions
+`
 
-```python
-class RadhaTeli:
-    name       = "Radha Teli"
-    education  = "M.Sc. Economics & Management"
-    location   = "India 🇮🇳"
-    focus      = ["Finance Analytics", "Business Strategy",
-                  "Marketing Research", "Data-Driven Decisions"]
-    tools      = ["Python", "SQL", "R", "Excel", "Power BI"]
-    currently  = "Building projects at the intersection of"
-                 "Finance & Analytics"
-    motto      = "Numbers tell stories. Strategy creates impact."
-```
+🎓 M.Sc. Economics and management 
 
-<br clear="right"/>
+📈 Interested in Finance, Analytics, Marketing & Business Strategy
 
----
+🧠 Using analytical thinking to solve real business problems
+
+📊 Exploring how numbers drive decision-making
 
 ## 🛠️ Tech & Tools Stack
 
