@@ -22,10 +22,10 @@
 
 ## 👩‍💼 About Me
 
-math
-Business\ Growth =
-Data + Strategy + Financial\ Decisions
-`
+
+Business Growth =
+Data + Strategy + Financial + Decisions
+
 
 🎓 M.Sc. Economics and management 
 
@@ -58,18 +58,18 @@ Data + Strategy + Financial\ Decisions
 </div>
 
 ---
-
 ## 🚀 Featured Projects
 
 <div align="center">
 
-| 🏛️ Project | 📌 Focus | 🔧 Key Skills |
-|:---|:---|:---|
-| **⚖️ KanoonSaathi** | Legal-tech startup concept | Business Modelling, Website Flow, Technology Strategy |
-| **🎬 OTT vs Cinema Research** | Consumer behaviour deep-dive | Primary Research, SWOT, Strategic Recommendations |
-| **💰 Finance Analytics Projects** | Capital budgeting & financial decisions | Ratio Analysis, Investment Decisions, Business Performance |
-| **🛒 Python-SQL Ecommerce** | End-to-end data analysis pipeline | Python, SQL, Jupyter, Data Wrangling |
-| **💻 LeetCode SQL Solutions** | Structured query problem-solving | SQL Optimization, Query Design |
+| 🏛️ Project                                   | 📌 Focus                                  | 🔧 Key Skills                                                    |
+| :-------------------------------------------  | :---------------------------------------- | :---------------------------------------------------------------- |
+| **📊 Customer Behavior Analytics Dashboard** | Customer insights & business intelligence | Power BI, Data Visualization, KPI Analysis, Customer Segmentation |
+| **⚖️ KanoonSaathi**                          | Legal-tech startup concept                | Business Modelling, Website Flow, Technology Strategy             |
+| **🎬 OTT vs Cinema Research**                | Consumer behaviour deep-dive              | Primary Research, SWOT, Strategic Recommendations                 |
+| **💰 Finance Analytics Projects**            | Capital budgeting & financial decisions   | Ratio Analysis, Investment Decisions, Business Performance        |
+| **🛒 Python-SQL Ecommerce**                  | End-to-end data analysis pipeline         | Python, SQL, Jupyter, Data Wrangling                              |
+| **💻 LeetCode SQL Solutions**                | Structured query problem-solving          | SQL Optimization, Query Design                                    |
 
 </div>
 
@@ -79,16 +79,13 @@ Data + Strategy + Financial\ Decisions
 
 <div align="center">
 
-```
-┌──────────────────────────┬──────────────────────────┬──────────────────────────┐
-│    💹 Finance Analytics  │  📣 Marketing & Research │  🎯 Strategy & Decisions │
-├──────────────────────────┼──────────────────────────┼──────────────────────────┤
-│  Capital Budgeting        │  Consumer Research        │  Business Case Analysis  │
-│  Financial Ratio Analysis │  Market Analysis          │  Competitive Strategy    │
-│  Investment Decisions     │  Competitor Analysis      │  Problem Solving         │
-│  Business Performance     │  Research Methodology     │  Data-Driven Planning    │
-└──────────────────────────┴──────────────────────────┴──────────────────────────┘
-```
+| 💹 Finance Analytics     | 📊 Business Analytics      | 🎯 Strategy & Research |
+| ------------------------ | -------------------------- | ---------------------- |
+| Capital Budgeting        | Power BI Dashboards        | Business Case Analysis |
+| Financial Ratio Analysis | SQL & Python Analytics     | Market Research        |
+| Investment Decisions     | Customer Behavior Analysis | Competitive Strategy   |
+| Business Performance     | Data Visualization         | Problem Solving        |
+| Financial Modelling      | KPI Tracking               | Data-Driven Decisions  |
 
 </div>
 
