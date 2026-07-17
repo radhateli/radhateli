@@ -58,7 +58,32 @@ Data + Strategy + Financial + Decisions
 </div>
 
 ---
+</div>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=radhateli&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165"/>
+
+
+---
+
+## 📊 Skills Overview
+
+<div align="center">
+
+| Skill | Proficiency |
+| :--- | :---: |
+| 🐍 Python | ████████░░ 80% |
+| 🗄️ SQL | █████████░ 90% |
+| 📊 Power BI | ████████░░ 80% |
+| 📗 Excel | ████████░░ 80% |
+| 📈 R | ██████░░░░ 60% |
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+
+
 ## 🚀 Featured Projects
 
 <div align="center">
