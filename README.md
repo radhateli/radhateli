@@ -115,20 +115,16 @@ Data + Strategy + Financial + Decisions
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
+## 📊 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=radhateli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=radhateli&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165"/>
+<p align="center">
 
-<br/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radhateli&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=radhateli&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" height="165"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=radhateli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-</div>
-
+</p>
 ---
 
 ## 🗺️ Contribution Graph
