@@ -117,15 +117,15 @@ Data + Strategy + Financial + Decisions
 
 
 ## 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radhateli&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=radhateli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
+<p>
+  <img align="left" src="https://github-stats-ivory-two.vercel.app/api/top-langs?username=radhateli&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="radhateli" />
 </p>
-
+<p>
+  <img align="center" src="https://github-stats-ivory-two.vercel.app/api?username=radhateli&show_icons=true&locale=en&theme=tokyonight" alt="radhateli" />
+</p>
+<p>
+  <img align="center" src="https://streak-stats.demolab.com?user=radhateli&" alt="radhateli" />
+</p>
 
 ## 🗺️ Contribution Graph
 
