@@ -35,6 +35,21 @@ Data + Strategy + Financial + Decisions
 
 📊 Exploring how numbers drive decision-making
 
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Radha_Teli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/radha-teli-845735356)
+&nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-radha952121@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:radha952121@gmail.com)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-radhateli-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radhateli)
+
+</div>
+
+
+
 ## 🛠️ Tech & Tools Stack
 
 <div align="center">
@@ -132,30 +147,6 @@ Data + Strategy + Financial + Decisions
 <div align="center">
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=radhateli&theme=tokyo-night&hide_border=true&area=true)](https://github.com/radhateli)
-
-</div>
-
----
-
-## 🎓 Certifications & Learning
-
-<div align="center">
-
-📂 Check out my [**Certificates Repository**](https://github.com/radhateli/Certificates) for a full list of completed courses and certifications.
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Radha_Teli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/radha-teli-845735356)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-radha952121@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:radha952121@gmail.com)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-radhateli-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radhateli)
 
 </div>
 
