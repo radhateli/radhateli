@@ -95,40 +95,21 @@ Data + Strategy + Financial + Decisions
 
 </p>
 
-
-
 ## 🚀 Featured Projects
 
 <div align="center">
 
-| 🏛️ Project                                   | 📌 Focus                                  | 🔧 Key Skills                                                    |
-| :-------------------------------------------  | :---------------------------------------- | :---------------------------------------------------------------- |
-| **📊 Customer Behavior Analytics Dashboard** | Customer insights & business intelligence | Power BI, Data Visualization, KPI Analysis, Customer Segmentation |
-| **⚖️ KanoonSaathi**                          | Legal-tech startup concept                | Business Modelling, Website Flow, Technology Strategy             |
-| **🎬 OTT vs Cinema Research**                | Consumer behaviour deep-dive              | Primary Research, SWOT, Strategic Recommendations                 |
-| **💰 Finance Analytics Projects**            | Capital budgeting & financial decisions   | Ratio Analysis, Investment Decisions, Business Performance        |
-| **🛒 Python-SQL Ecommerce**                  | End-to-end data analysis pipeline         | Python, SQL, Jupyter, Data Wrangling                              |
-| **💻 LeetCode SQL Solutions**                | Structured query problem-solving          | SQL Optimization, Query Design                                    |
+| 🚀 Project | 📌 Focus Area | 🛠️ Technologies / Skills |
+|:-----------|:-------------|:--------------------------|
+| **📊 Customer Behavior Analytics Dashboard** | Customer segmentation, KPI tracking & business insights | Power BI, Excel, Data Visualization, Business Intelligence |
+| **⚖️ KanoonSaathi (Startup Project)** | Legal-tech startup concept & business model | Business Strategy, Website Flow, Market Analysis |
+| **🎬 OTT vs Cinema Research** | Consumer behavior & entertainment market research | Research Methodology, Survey Analysis, SWOT, Strategic Recommendations |
+| **💰 Finance Analytics Projects** | Capital budgeting, financial performance & investment analysis | Excel, Financial Ratio Analysis, NPV, IRR, Business Finance |
+| **🛒 Python-SQL Ecommerce** | Data cleaning, EDA & business problem-solving | Python, Pandas, NumPy, Matplotlib, Jupyter Notebook |
+| **🗃️ LeetCode SQL Solutions**   | Structured query problem-solving | SQL Optimization, Query Design                                     |
+| **💻 Coding Solutions Repository** | Problem-solving & programming practice | LeetCode, HackerRank, Python, SQL, DSA, Algorithms |
 
 </div>
-
----
-
-## 📐 What I Work On
-
-<div align="center">
-
-| 💹 Finance Analytics     | 📊 Business Analytics      | 🎯 Strategy & Research |
-| ------------------------ | -------------------------- | ---------------------- |
-| Capital Budgeting        | Power BI Dashboards        | Business Case Analysis |
-| Financial Ratio Analysis | SQL & Python Analytics     | Market Research        |
-| Investment Decisions     | Customer Behavior Analysis | Competitive Strategy   |
-| Business Performance     | Data Visualization         | Problem Solving        |
-| Financial Modelling      | KPI Tracking               | Data-Driven Decisions  |
-
-</div>
-
----
 
 
 ## 📊 GitHub Analytics
