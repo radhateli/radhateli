@@ -18,13 +18,13 @@
 
 ## 👩‍💼 About Me
 
-I am an **M.Sc. Economics & Management student at IIIT Lucknow** with an academic foundation in Mathematics and a growing focus on data-driven business decision-making.
+I am an **M.Sc. Economics & Management student at IIIT Lucknow** with an academic foundation in Mathematics and a growing focus on Data-Driven Business Decision-making.
 
-I enjoy combining **economics, statistics, finance, analytics, and machine learning** to understand business problems and derive meaningful insights.
+I enjoy combining **Economics, Statistics, Finance, Analytics, and Machine Learning** to understand business problems and derive meaningful insights.
 
 - 🎓 M.Sc. Economics & Management | IIIT Lucknow
 - 📊 Interested in Data Analytics, Business Intelligence, Finance, and Econometrics
-- 🤖 Exploring Machine Learning, statistical modelling, and predictive analytics
+- 🤖 Exploring Machine Learning, Statistical modelling, and predictive analytics
 - 💡 Interested in translating analytical findings into practical business recommendations
 
 ## 🛠️ Tech Stack & Skills
@@ -57,8 +57,9 @@ I enjoy combining **economics, statistics, finance, analytics, and machine learn
 | Project | Focus Area | Tools / Skills |
 |:--|:--|:--|
 | [💳 Credit Card Default – Econometric & ML Analysis](https://github.com/radhateli/Credit-card-default-econometric-analysis) | Credit-risk analysis, regression models, Logit/Probit comparison, customer segmentation, time-series exploration, and ML model comparison | Python, Pandas, NumPy, Statsmodels, Scikit-learn, Econometrics |
+| [🎬 OTT vs Cinema – Consumer Research](https://github.com/radhateli/Future_of_Cinema_vs_OTT) | Consumer behaviour, OTT vs Cinema preferences, pricing analysis, customer loyalty and switching behaviour | Market Research, Primary & Secondary Research, Survey Analysis, Consumer Behaviour, SWOT |
 | [💰 Finance & Analytics Projects](https://github.com/radhateli/Finance-Analytics-Projects) | CESIM business strategy simulation, Adani capital budgeting, and financial ratio analysis | Financial Analysis, Excel, NPV, IRR, Strategy |
-| [📊 Marketing & Business Projects](https://github.com/radhateli/Marketing-and-Business-Projects) | OTT vs Cinema consumer research, KanoonSaathi startup concept, and business case studies | Market Research, Consumer Behaviour, Business Strategy |
+| [📊 Marketing & Business Projects](https://github.com/radhateli/Marketing-and-Business-Projects) | KanoonSaathi startup concept, and business case studies | Market Research, Consumer Behaviour, Business Strategy |
 | [🛒 E-Commerce Data Analysis – SQL & Python](https://github.com/radhateli/Python-SQL-Ecommerce-Project-Public) | Customer, orders, sales, payments, and category-level business analysis | SQL, MySQL, Python, Pandas |
 | [🧮 LeetCode SQL Solutions](https://github.com/radhateli/Leetcode-SQL-Solution) | SQL practice covering database query problems | SQL, Query Design, Joins, Aggregations |
 | [💻 Coding Solutions](https://github.com/radhateli/Coding-solutions) | Programming and problem-solving practice | SQL, Python, C++, Algorithms |
